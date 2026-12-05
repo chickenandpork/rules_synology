@@ -6,7 +6,7 @@ toolchain go1.27.4
 
 require (
 	github.com/disintegration/imaging v1.6.2
-	github.com/srwiley/oksvg v0.0.0-20261128223155-6cfcc1719ad0
+	github.com/srwiley/oksvg v0.0.0-20261205032132-34f653cf59c4
 	github.com/srwiley/rasterx v0.0.0-20261128054241-78f2104be592
 )
 
