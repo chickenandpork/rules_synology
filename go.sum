@@ -1,7 +1,7 @@
 github.com/disintegration/imaging v1.6.2 h1:w1LecBlG2Lnp8B3jk5zSuNqd7b4DXhcjwek1ei82L+c=
 github.com/disintegration/imaging v1.6.2/go.mod h1:44/5580QXChDfwIclfc/PCwrr44amcmDAg8hxG0Ewe4=
-github.com/srwiley/oksvg v0.0.0-20261128223155-6cfcc1719ad0 h1:xyZ+jIWiAoh29SyPqbaOmNBMb7zJVQ8wIOz/lVdsrwc=
-github.com/srwiley/oksvg v0.0.0-20261128223155-6cfcc1719ad0/go.mod h1:/IDkhd6oVxHu5mGDgEZ4saN5eGQzFLH8gM5fUh8Q4uk=
+github.com/srwiley/oksvg v0.0.0-20261205032132-34f653cf59c4 h1:h/Uchbz9+PDVgFMEkDdgZOuSF1arwbIA1PTPhtk1XYM=
+github.com/srwiley/oksvg v0.0.0-20261205032132-34f653cf59c4/go.mod h1:/IDkhd6oVxHu5mGDgEZ4saN5eGQzFLH8gM5fUh8Q4uk=
 github.com/srwiley/rasterx v0.0.0-20261128054241-78f2104be592 h1:pd3VnNYlvepO3o7LMQI4wWkGfRO3ENSaVl6nR3gi0CM=
 github.com/srwiley/rasterx v0.0.0-20261128054241-78f2104be592/go.mod h1:nXTWP6+gD5+LUJ8krVhhoeHjvHTutPxMYl5SvkcnJNE=
 golang.org/x/image v0.0.0-20191009234506-e7c1f5e7dbb8/go.mod h1:FeLwcggjj3mMvU+oOTbSwawSJRM1uh48EjtB4UJZlP0=
